@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AGRO INFINITY</title>
+<style>
+body{font-family:Arial;text-align:center}
+nav a{margin:10px}
+button{padding:6px 12px;margin:5px}
+</style>
+</head>
+<body>
+
+<h1 id="title">🌾 AGRO INFINITY</h1>
+
+<div>
+  <button onclick="setLang('en')">English</button>
+  <button onclick="setLang('te')">తెలుగు</button>
+  <button onclick="setLang('hi')">हिंदी</button>
+</div>
+
+<nav>
+  <a href="products.html" id="p">Products</a>
+  <a href="contact.html" id="c">Contact</a>
+</nav>
+
+<h2 id="hero">Buy Fresh from Farmers</h2>
+<p id="desc">Best crops at best price</p>
+
+<script>
+function setLang(l){
+ if(l=="en"){title.innerText="🌾 AGRO INFINITY";hero.innerText="Buy Fresh from Farmers";desc.innerText="Best crops at best price";p.innerText="Products";c.innerText="Contact";}
+ if(l=="te"){title.innerText="🌾 అగ్రో ఇన్ఫినిటీ";hero.innerText="రైతుల నుండి నేరుగా కొనండి";desc.innerText="మంచి పంటలు మంచి ధరకు";p.innerText="ఉత్పత్తులు";c.innerText="సంప్రదించండి";}
+ if(l=="hi"){title.innerText="🌾 एग्रो इन्फिनिटी";hero.innerText="किसानों से सीधे खरीदें";desc.innerText="अच्छी फसल अच्छी कीमत पर";p.innerText="उत्पाद";c.innerText="संपर्क करें";}
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Products</title></head>
+<body>
+
+<h2>🌱 Crops / పంటలు / फसलें</h2>
+<ul>
+<li>🌾 Rice / బియ్యం / चावल – ₹40/kg <button onclick="add()">Add</button></li>
+<li>🍅 Tomato / టమోటా / टमाटर – ₹20/kg <button onclick="add()">Add</button></li>
+<li>🥔 Potato / ఆలుగడ్డ / आलू – ₹25/kg <button onclick="add()">Add</button></li>
+</ul>
+
+<a href="index.html">⬅ Back</a>
+
+<script>
+function add(){alert("Added to Cart!\nకార్ట్‌లో జోడించబడింది!\nकार्ट में जोड़ा गया!")}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Contact</title></head>
+<body>
+
+<h2>📞 Contact / సంప్రదించండి / संपर्क करें</h2>
+
+<form onsubmit="return send()">
+<label>Name / పేరు / नाम</label><br>
+<input required><br><br>
+
+<label>Email / ఈమెయిల్ / ईमेल</label><br>
+<input type="email" required><br><br>
+
+<label>Message / సందేశం / संदेश</label><br>
+<textarea required></textarea><br><br>
+
+<button>Send / పంపండి / भेजें</button>
+</form>
+
+<script>
+function send(){
+ alert("Message Sent!\nసందేశం పంపబడింది!\nसंदेश भेजा गया!");
+ return false;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Register</title></head>
+<body>
+
+<h2 id="title">Register</h2>
+
+<div>
+  <button onclick="setLang('en')">English</button>
+  <button onclick="setLang('te')">తెలుగు</button>
+  <button onclick="setLang('hi')">हिंदी</button>
+</div>
+
+<form onsubmit="return registerUser()">
+  <label id="l1">Name</label><br>
+  <input required><br><br>
+
+  <label id="l2">Email</label><br>
+  <input type="email" required><br><br>
+
+  <label id="l3">Password</label><br>
+  <input type="password" required><br><br>
+
+  <button id="btn">Register</button>
+</form>
+
+<script>
+function setLang(l){
+ if(l=="en"){title.innerText="Register";l1.innerText="Name";l2.innerText="Email";l3.innerText="Password";btn.innerText="Register";}
+ if(l=="te"){title.innerText="నమోదు";l1.innerText="పేరు";l2.innerText="ఈమెయిల్";l3.innerText="పాస్‌వర్డ్";btn.innerText="నమోదు";}
+ if(l=="hi"){title.innerText="रजिस्टर करें";l1.innerText="नाम";l2.innerText="ईमेल";l3.innerText="पासवर्ड";btn.innerText="रजिस्टर";}
+}
+function registerUser(){
+ alert("Registered Successfully!\nనమోదు విజయవంతం!\nरजिस्ट्रेशन सफल!");
+ return false;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Login</title></head>
+<body>
+
+<h2 id="title">Login</h2>
+
+<div>
+  <button onclick="setLang('en')">English</button>
+  <button onclick="setLang('te')">తెలుగు</button>
+  <button onclick="setLang('hi')">हिंदी</button>
+</div>
+
+<form onsubmit="return loginUser()">
+  <label id="l1">Email</label><br>
+  <input type="email" required><br><br>
+
+  <label id="l2">Password</label><br>
+  <input type="password" required><br><br>
+
+  <button id="btn">Login</button>
+</form>
+
+<script>
+function setLang(l){
+ if(l=="en"){title.innerText="Login";l1.innerText="Email";l2.innerText="Password";btn.innerText="Login";}
+ if(l=="te"){title.innerText="లాగిన్";l1.innerText="ఈమెయిల్";l2.innerText="పాస్‌వర్డ్";btn.innerText="లాగిన్";}
+ if(l=="hi"){title.innerText="लॉगिन करें";l1.innerText="ईमेल";l2.innerText="पासवर्ड";btn.innerText="लॉगिन";}
+}
+function loginUser(){
+ alert("Login Successful!\nలాగిన్ విజయవంతం!\nलॉगिन सफल!");
+ return false;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Cart</title></head>
+<body>
+
+<h2 id="title">Your Cart</h2>
+
+<div>
+  <button onclick="setLang('en')">English</button>
+  <button onclick="setLang('te')">తెలుగు</button>
+  <button onclick="setLang('hi')">हिंदी</button>
+</div>
+
+<ul id="items">
+  <li>🌾 Rice – ₹40</li>
+  <li>🍅 Tomato – ₹20</li>
+</ul>
+
+<button id="btn" onclick="checkout()">Checkout</button>
+
+<script>
+function setLang(l){
+ if(l=="en"){title.innerText="Your Cart";btn.innerText="Checkout";}
+ if(l=="te"){title.innerText="మీ కార్ట్";btn.innerText="చెల్లింపు";}
+ if(l=="hi"){title.innerText="आपकी कार्ट";btn.innerText="चेकआउट";}
+}
+function checkout(){
+ alert("Order Placed!\nఆర్డర్ పూర్తయింది!\nऑर्डर हो गया!");
+}
+</script>
+
+
+
+</body>
+</html>
